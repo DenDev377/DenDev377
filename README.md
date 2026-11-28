@@ -155,9 +155,9 @@ SQLite dan memiliki fitur pengelolaan data pegawai serta tabel gaji.
 I'm always interested in learning new technologies, building projects,
 and collaborating on interesting ideas.
 
-📧 **Email:** [dedeny1321@gmail.com]  
-💼 **LinkedIn:** [LinkedIn Profile]  
-🌐 **Portfolio:** [Portfolio Website]
+📧 **Email:** dedeny1321@gmail.com 
+💼 **LinkedIn:** -
+🌐 **Portfolio:** -
 
 ---
 
